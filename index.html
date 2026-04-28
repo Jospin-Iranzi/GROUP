@@ -1,1 +1,46 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURRENCY-EXCHANGE</title>
+    <link rel="stylesheet" href="currency.css">
+</head>
+<body>
+    <header>
+    <h2>XYZ-COMPANY</h2>
+    <p>CURRENCY EXCHANGE PLATFORM</p>
+</header>
+<div class="container">   
+<div class="card">
+    <div class="row">
+        <div class="box">
+            <label>Amount</label>
+            <input type="number" id="a" value="100">
+        </div>
+        <div class="box">
+            <label>From</label>
+            <select id="f">
+                <option value="USD">USD</option>
+                <option value="RWF">RWF</option>
+            </select>
+        </div>
+        <div class="box">
+            <label>To</label>
+            <select id="t">
+                <option value="RWF">RWF</option>
+                <option value="USD">USD</option>
+            </select>
+        </div>
+    </div>
+     <div class="result">
+           <b><small>Result</small></b>
+            </div>
+    <div class="bottom">
+        <button onclick="convert()">Convert</button> 
+        <h4 id="r">00.00</h4>
+    </div>   
+    <script src="currency.js"></script>
+</body>
+</html>
