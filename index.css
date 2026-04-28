@@ -1,1 +1,68 @@
 
+body {
+            margin: 0;
+            font-family: Arial;
+            background: #f2f2f2;
+            justify-content: center;
+            text-align: center;
+            height: 500px;
+            padding: 0px 30px; 
+        }
+        header {
+            width: 1300px;
+            background: #1a1464;
+            color: #fff;
+            padding: 20px 0;
+        }
+        .container{
+            justify-content: center;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            height: 550px;
+            width: 1300px;
+        }
+        .card {
+            background: #fff;
+            width: 1200px;
+            margin: -30px auto;
+            padding: 40px 30px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+        .row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .box {
+            flex: 1;
+            text-align: left;
+        }
+        label {
+            display: block;
+            font-size: 14px;
+            text-align: left;
+            margin-bottom: 5px;
+        }
+        input, select {
+            width: 90%;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        .result{
+            text-align: right;
+        }
+        .bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+        button {
+            border-radius: 10px;
+            background: #1a1464;
+            color: #fff;
+            height: 40px;
+            width: 80px;
+        }
+        .converter{
+            text-align: right;
+        }
